@@ -9,6 +9,7 @@ Welcome to my practice projects folder! This space records the mini-projects I h
 | # | Project Name | Concepts Practiced | Source Code |
 | :--- | :--- | :--- | :--- |
 | 1 | **Random Quote Generator** | Arrays, `Math.random()`, `Math.floor()`, Event Handling, `innerHTML` | [View Project](https://github.com/akshita678/Java_Script/tree/main/Practice_Projects/Randome_Quote_Generator) |
+| 1 | **Compatibilty Tester** | `Forms`, `.length`, `**`, `Event Handling`, `textcontent` | [View Project](https://github.com/akshita678/Java_Script/tree/main/Practice_Projects/Randome_Quote_Generator) |
 
 ---
 
